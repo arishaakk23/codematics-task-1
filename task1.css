@@ -1,9 +1,10 @@
 body{
-  width: 720px;
-  margin: 25px auto;
-  padding: 10px;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
   border: 2px solid black;
-  background: white;
+  box-sizing: border-box; 
 }
 
 header{
